@@ -1,0 +1,53 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    height:2000px;     
+    padding:100px;
+}
+
+
+.container{
+    width:500px;
+    height:500px;
+    border:2px solid black;
+    margin-left: 100px;
+    margin-top: 100px;
+    position:relative;
+}
+
+
+.box{
+    width:100px;
+    height:100px;
+    border:2px solid black;
+    color:white;
+    font-size:20px;
+    
+}
+
+
+.box1{
+    background:red;
+}
+
+
+.box2{
+    background:green;
+}
+
+
+.box3{
+    background:blue;
+}
+
+
+.box4{
+    background:linear-gradient(red,yellow);
+    position : sticky;
+    top : 20px;
+}
